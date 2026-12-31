@@ -13,13 +13,13 @@ Works everywhere:
 Install in one command using the Agent Skills CLI:
 
 ```bash
-npx skills add <your-username>/job-finding-skill
+npx skills add subhamoydatta703/engineering-job-finding-skill
 ```
 
 To install globally across all projects:
 
 ```bash
-npx skills add <your-username>/job-finding-skill -g
+npx skills add subhamoydatta703/engineering-job-finding-skill -g
 ```
 
 <details>
